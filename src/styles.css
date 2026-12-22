@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background: #f5f6f8;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.item-list {
+  padding: 0;
+  list-style: none;
+}
+
+.item-list button {
+  width: 100%;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+button {
+  padding: 10px 14px;
+  font: inherit;
+  background: #eef2f8;
+  border: 1px solid #c5cfdd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dfe7f2;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+input {
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.error {
+  margin: 0 0 8px;
+  color: #b00020;
+}
